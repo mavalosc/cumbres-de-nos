@@ -1,0 +1,48 @@
+:root {
+  --tinta: #1f2a24;
+  --suave: #4d5b53;
+  --fondo: #f6f4ef;
+  --papel: #ffffff;
+  --verde: #2f5d46;
+  --verde-claro: #e3ece5;
+  --linea: #d9d6cc;
+}
+* { box-sizing: border-box; }
+html { font-size: 17px; }
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  color: var(--tinta);
+  background: var(--fondo);
+  line-height: 1.6;
+}
+a { color: var(--verde); }
+.ancho { max-width: 46rem; margin: 0 auto; padding: 0 1.25rem; }
+
+header.sitio { background: var(--verde); color: #fff; }
+header.sitio .ancho { display: flex; justify-content: space-between; align-items: center; padding-top: .9rem; padding-bottom: .9rem; gap: 1rem; flex-wrap: wrap; }
+header.sitio a { color: #fff; text-decoration: none; }
+header.sitio .marca { font-weight: 700; letter-spacing: .01em; }
+header.sitio nav a { margin-left: 1.1rem; opacity: .9; }
+header.sitio nav a:hover { opacity: 1; text-decoration: underline; }
+
+.portada { padding: 3.2rem 0 2.4rem; border-bottom: 1px solid var(--linea); }
+.portada h1 { font-family: Georgia, "Times New Roman", serif; font-weight: 600; font-size: 2.2rem; line-height: 1.2; margin: 0 0 .6rem; }
+.portada p { color: var(--suave); font-size: 1.1rem; margin: 0; max-width: 36rem; }
+
+main section { padding: 2rem 0; border-bottom: 1px solid var(--linea); }
+main section:last-child { border-bottom: 0; }
+h2 { font-family: Georgia, "Times New Roman", serif; font-weight: 600; font-size: 1.4rem; margin: 0 0 .8rem; }
+h3 { font-size: 1.05rem; margin: 1.4rem 0 .4rem; }
+ul { padding-left: 1.2rem; }
+li { margin: .3rem 0; }
+
+.tarjetas { display: grid; grid-template-columns: repeat(auto-fit, minmax(13rem, 1fr)); gap: 1rem; margin-top: 1rem; }
+.tarjeta { background: var(--papel); border: 1px solid var(--linea); border-radius: 8px; padding: 1rem 1.1rem; }
+.tarjeta h3 { margin-top: 0; }
+.tarjeta p { margin: 0; color: var(--suave); }
+
+.nota { background: var(--verde-claro); border-radius: 8px; padding: 1rem 1.1rem; }
+.dato { font-weight: 600; }
+
+footer { color: var(--suave); font-size: .9rem; padding: 2rem 0 3rem; }
